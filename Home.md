@@ -2,7 +2,7 @@ This is fork of [Fody.PropertyChanged](https://github.com/Fody/PropertyChanged) 
 
 But there few additions and changes which will be described in the fork wiki.
 
-# Advanced topics:
+## Advanced topics:
 
 * [[Auto-dependencies between properties]]
 * [[Property to Field mapping]]
