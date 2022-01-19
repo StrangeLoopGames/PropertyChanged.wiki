@@ -19,4 +19,4 @@ will emit `PropertyChanged` event for `FullName` when either `FirstName` or `Las
 
 `PropertyA` depends on `PropertyB` when:
 - `PropertyA` getter reads `PropertyB` (this.FirstName)
-- `PropertyA` getter reads `PropertyB`'s [mapped field](Property to Field Mapping) (this.lastName)
+- `PropertyA` getter reads `PropertyB`'s [mapped field](Property-to-Field-Mapping) (this.lastName)
