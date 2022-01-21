@@ -1,6 +1,6 @@
 In case if you require more control when property notifications emitted you can use `OnlyNotifyWithAttributes` config option.
 
-Example:
+Configuration example:
 
 ```xml
 <PropertyChanged OnlyNotifyWithAttributes="System.ComponentModel.DisplayNameAttribute,System.ComponentModel.DescriptionAttribute"/>
