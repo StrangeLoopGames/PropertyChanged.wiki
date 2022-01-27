@@ -1,6 +1,6 @@
 When the option enabled in XML config:
 ```xml
-<PropertyChanged DisabledBeforeAfterForReadOnlyPropertie="true" />
+<PropertyChanged DisableBeforeAfterForReadOnlyPropertie="true" />
 ```
 then instead of actual before/after values for read-only properties it will provide default values.
 If you still need to receive real values then you can add `[ForceBeforeAfter]` for such property.
