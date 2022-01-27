@@ -5,7 +5,7 @@ When the option enabled in XML config:
 then instead of actual before/after values for read-only properties it will provide default values.
 If you still need to receive real values then you can add `[ForceBeforeAfter]` for such property.
 
-In most cases you only need to track values for settable properties and only aware when read only property changes so you can update description or tooltip. Often before value and even after value for such property may not be calculatable because of incomplete object state and potential NRE. So with that option you can avoid such errors and significantly improve performance in some cases if you need to track before/after values (i.e. with Interceptor).
+In most cases you only need to track values for settable properties and only aware when read only property changes so you can update description or tooltip. Often enough a before value and even an after value for such property may not be calculatable because of an incomplete object state and potentially the getter may throw NRE. So with that option you can avoid such errors and significantly improve performance in some cases if you need to track before/after values (i.e. with Interceptor).
 
 Example:
 ```csharp
