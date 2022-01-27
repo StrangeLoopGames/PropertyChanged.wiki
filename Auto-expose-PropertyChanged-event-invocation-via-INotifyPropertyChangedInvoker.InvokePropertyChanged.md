@@ -4,6 +4,7 @@ When the option enabled in XML config:
 ```
 then all `INotifyPropertyChanged` types with non-custom `PropertyChanged` event will implement `INotifyPropertyChangedInvoker` interface. With the interface you can invoke `PropertyChanged` event via `InvokePropertyChanged` interface method.
 
+**When the option used ensure Package dependency doesn't have `PrivateAssets=true` attribute which required by default because without the option `PropertyChanged` dependency cleared**
 
 Source
 ```c#
