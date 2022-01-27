@@ -6,6 +6,7 @@ But there few additions and changes which will be described in the fork wiki.
 
 * [[Only notify properties with specific custom attributes]]
 * [[Only provide before/after values for writeable properties]]
+* [[Auto-expose PropertyChanged event invocation via INotifyPropertyChangedInvoker.InvokePropertyChanged]]
 
 ## Advanced topics:
 
